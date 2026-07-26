@@ -13,13 +13,13 @@ Is inequality actually falling in developing countries,
 or are we just measuring it poorly?
 
 ## Key Findings
-- Brazil and South Africa consistently show highest inequality 
+- Brazil and South Africa consistently show the highest inequality 
   (Gini 55–65) throughout 1990–2023
-- China shows dramatic inequality rise from 32 (1990) to 43 
+- China shows a dramatic rise in inequality from 32 (1990) to 43 
   (2005) during rapid growth — a classic Kuznets curve pattern
 - Nordic and European countries (Sweden, Germany) maintain stable 
   low inequality, reflecting strong redistributive institutions
-- India shows surprisingly low Gini (~25) but this likely reflects 
+- India shows a surprisingly low Gini (~25), but this likely reflects 
   data quality issues rather than actual equality:
   - Ultra-rich systematically undercounted in household surveys
   - Poorest populations harder to reach (non-response bias)
